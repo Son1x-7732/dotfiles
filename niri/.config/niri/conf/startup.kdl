@@ -1,4 +1,5 @@
 spawn-at-startup "noctalia"
+spawn-at-startup "env" "QT_SCALE_FACTOR=1.2" "vicinae" "server"
 spawn-at-startup "wl-clip-persist" "--clipboard" "regular"
 
 hotkey-overlay {

@@ -2,7 +2,9 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     Mod+Return hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    Mod+Space { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    // Mod+Space { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    // Mod+Space { spawn "fuzzel"; }
+    Mod+Space { spawn "vicinae" "toggle"; }
     Mod+V { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
     Mod+Shift+Q { spawn "noctalia" "msg" "panel-toggle" "session"; }
 

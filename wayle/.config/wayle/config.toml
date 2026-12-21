@@ -1,0 +1,39 @@
+[general]
+font-sans = "Fira Sans"
+font-mono = "Google Sans Code"
+
+[bar]
+scale = 1.0
+location = "top"
+exclusive = true
+layer = "top"
+background-opacity = 85
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+dropdown-opacity = 90
+dropdown-shadow = true
+dropdown-autohide = true
+
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["clock"]
+right = [
+    "systray",
+    "volume",
+    "bluetooth",
+    "network",
+    "battery",
+    "notifications",
+]
+
+[modules.hyprland-workspaces]
+min-workspace-count = 0
+monitor-specific = true
+show-special = true
+app-icons-show = true
+app-icons-dedupe = true
+icon-size = 0.8
+label-size = 0.9

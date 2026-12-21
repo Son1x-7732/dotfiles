@@ -23,6 +23,23 @@ window-rule {
     open-floating true
 }
 
+// Blurred, transparent apps (except YouTube so video stays crisp & opaque)
+window-rule {
+    match app-id="com.system76.CosmicFiles"
+    match app-id="helium"
+    match app-id=r#"firefox$"#
+    match app-id="md.obsidian.Obsidian"
+    match app-id="Chatgpt"
+    match app-id="dev.zed.Zed"
+    exclude title=r#"(?i)YouTube"#
+    draw-border-with-background false
+    opacity 0.88
+    background-effect {
+        blur true
+        xray false
+    }
+}
+
 // Blurred, transparent kitty
 window-rule {
     match app-id="kitty"
@@ -32,14 +49,17 @@ window-rule {
     }
 }
 window-rule {
-    match app-id="dev.zed.Zed"
-    background-effect {
-        blur true
-    }
-}
-window-rule {
 	match app-id="dev.noctalia.Noctalia"
 	background-effect {
 		blur true
 	}
+}
+
+// Blurred Vicinae launcher layer
+layer-rule {
+    match namespace="^vicinae$"
+    background-effect {
+        blur true
+        xray false
+    }
 }
